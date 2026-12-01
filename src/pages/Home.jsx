@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import LoginModal from '../components/LoginModal.jsx'
 import PageShell from '../components/PageShell.jsx'
 import { gift } from '../content.js'
@@ -31,6 +31,10 @@ export default function Home() {
   const [musicPlaying, setMusicPlaying] = useState(false)
   const [musicLoading, setMusicLoading] = useState(false)
   const birthdayAudioRef = useRef(null)
+
+  useEffect(() => {
+    fetch('/api/health', { cache: 'no-store' }).catch(() => {})
+  }, [])
 
   function startBirthdayMusic() {
     const audio = birthdayAudioRef.current
