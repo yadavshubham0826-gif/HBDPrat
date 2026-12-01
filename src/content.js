@@ -135,7 +135,7 @@ With love,`,
 
   videoTitle: 'A video message',
   videoNote: 'Hi Special , This is For you. Hope ! You will like it.',
-  videoSrc: 'https://firebasestorage.googleapis.com/v0/b/drc-political-science.firebasestorage.app/o/Personal%2Fmessage.mp4?alt=media&token=39a17c8b-204d-4452-8ab9-1acf707ed4c5',
+  videoSrc: 'https://firebasestorage.googleapis.com/v0/b/drc-political-science.firebasestorage.app/o/Personal%2Fmessage%20latest.mp4?alt=media&token=f6c81fc4-f440-41e6-8c51-02b4c75570a4',
   videoPoster: '',
   closingLine: 'Happy birthday Pratima. I am so glad that I got a Chance to Know You.',
 }
